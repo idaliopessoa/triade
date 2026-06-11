@@ -1,0 +1,107 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pilar 01 · ícone de monitoração — preview</title>
+  <link rel="stylesheet" href="css/site.css" />
+  <style>
+    body { background: var(--bg); color: var(--fg); padding: 64px 32px; min-height: 100vh; }
+    .preview-grid { max-width: 1100px; margin: 0 auto; display: grid; gap: 80px; }
+    .preview-block { display: grid; gap: 24px; }
+    .preview-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .swatch-row { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; padding: 32px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .swatch-row figure { margin: 0; display: grid; gap: 12px; justify-items: center; }
+    .swatch-row figcaption { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+    .swatch-row .box { width: 96px; height: 96px; border: 1px solid var(--border); border-radius: var(--radius-md); display: grid; place-items: center; }
+    .swatch-row .box-lg { width: 160px; height: 160px; }
+    .swatch-row .box-sm { width: 64px; height: 64px; }
+    .pillar-mock { display: grid; grid-template-columns: 72px 1fr; gap: var(--gap-md) var(--gap-lg); align-items: start; padding: var(--gap-lg) 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); max-width: 760px; }
+    .pillar-mock .pillar-head { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+    .pillar-mock .pillar-icon { width: 48px; height: 48px; color: oklch(78% 0.16 75); }
+    .pillar-mock .pillar-no { font-family: var(--font-mono); font-size: 13px; color: var(--accent); letter-spacing: 0.06em; }
+    .pillar-mock h3 { margin: 0 0 8px; font-size: 24px; }
+    .pillar-mock p { margin: 0; color: var(--muted); max-width: 60ch; }
+    .pillar-mock .tags { margin-top: var(--gap-md); display: flex; flex-wrap: wrap; gap: 6px; }
+  </style>
+</head>
+<body>
+  <div class="preview-grid">
+    <div class="preview-block">
+      <p class="preview-label">Pilar 01 · monitoração — variações de tamanho</p>
+      <div class="swatch-row">
+        <figure>
+          <div class="box box-lg">
+            <svg width="96" height="96" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 24 L46 24" stroke="oklch(62% 0.13 70)" stroke-width="0.6" stroke-dasharray="1 3" opacity="0.45"/>
+              <path d="M2 16 L46 16" stroke="oklch(62% 0.13 70)" stroke-width="0.4" stroke-dasharray="1 3" opacity="0.25"/>
+              <path d="M2 32 L46 32" stroke="oklch(62% 0.13 70)" stroke-width="0.4" stroke-dasharray="1 3" opacity="0.25"/>
+              <path d="M2 26 L10 26 L13 18 L16 34 L19 12 L22 26 L28 26 L31 22 L34 30 L37 26 L46 26" stroke="oklch(62% 0.13 70)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.55"/>
+              <path d="M2 24 L10 24 L13 16 L16 32 L19 10 L22 24 L28 24 L31 20 L34 28 L37 24 L46 24" stroke="oklch(78% 0.16 75)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M2 22 L10 22 L13 14 L16 30 L19 8 L22 22 L28 22 L31 18 L34 26 L37 22 L46 22" stroke="oklch(86% 0.16 90)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85"/>
+              <circle cx="19" cy="10" r="2.2" fill="oklch(86% 0.16 90)"/>
+              <circle cx="19" cy="10" r="4.5" fill="none" stroke="oklch(86% 0.16 90)" stroke-width="0.5" opacity="0.5"/>
+            </svg>
+          </div>
+          <figcaption>96 × 96</figcaption>
+        </figure>
+        <figure>
+          <div class="box">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 24 L46 24" stroke="oklch(62% 0.13 70)" stroke-width="0.6" stroke-dasharray="1 3" opacity="0.45"/>
+              <path d="M2 26 L10 26 L13 18 L16 34 L19 12 L22 26 L28 26 L31 22 L34 30 L37 26 L46 26" stroke="oklch(62% 0.13 70)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.55"/>
+              <path d="M2 24 L10 24 L13 16 L16 32 L19 10 L22 24 L28 24 L31 20 L34 28 L37 24 L46 24" stroke="oklch(78% 0.16 75)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M2 22 L10 22 L13 14 L16 30 L19 8 L22 22 L28 22 L31 18 L34 26 L37 22 L46 22" stroke="oklch(86% 0.16 90)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85"/>
+              <circle cx="19" cy="10" r="2.2" fill="oklch(86% 0.16 90)"/>
+              <circle cx="19" cy="10" r="4.5" fill="none" stroke="oklch(86% 0.16 90)" stroke-width="0.5" opacity="0.5"/>
+            </svg>
+          </div>
+          <figcaption>48 × 48 (uso no pilar)</figcaption>
+        </figure>
+        <figure>
+          <div class="box box-sm">
+            <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M2 26 L10 26 L13 18 L16 34 L19 12 L22 26 L28 26 L31 22 L34 30 L37 26 L46 26" stroke="oklch(62% 0.13 70)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.55"/>
+              <path d="M2 24 L10 24 L13 16 L16 32 L19 10 L22 24 L28 24 L31 20 L34 28 L37 24 L46 24" stroke="oklch(78% 0.16 75)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M2 22 L10 22 L13 14 L16 30 L19 8 L22 22 L28 22 L31 18 L34 26 L37 22 L46 22" stroke="oklch(86% 0.16 90)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85"/>
+              <circle cx="19" cy="10" r="2.2" fill="oklch(86% 0.16 90)"/>
+            </svg>
+          </div>
+          <figcaption>32 × 32</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="preview-block">
+      <p class="preview-label">In situ · simulação do pilar 01</p>
+      <article class="pillar-mock">
+        <div class="pillar-head">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" width="48" height="48" aria-hidden="true">
+              <path d="M2 24 L46 24" stroke="oklch(62% 0.13 70)" stroke-width="0.6" stroke-dasharray="1 3" opacity="0.45"/>
+              <path d="M2 16 L46 16" stroke="oklch(62% 0.13 70)" stroke-width="0.4" stroke-dasharray="1 3" opacity="0.25"/>
+              <path d="M2 32 L46 32" stroke="oklch(62% 0.13 70)" stroke-width="0.4" stroke-dasharray="1 3" opacity="0.25"/>
+              <path d="M2 26 L10 26 L13 18 L16 34 L19 12 L22 26 L28 26 L31 22 L34 30 L37 26 L46 26" stroke="oklch(62% 0.13 70)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.55"/>
+              <path d="M2 24 L10 24 L13 16 L16 32 L19 10 L22 24 L28 24 L31 20 L34 28 L37 24 L46 24" stroke="oklch(78% 0.16 75)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M2 22 L10 22 L13 14 L16 30 L19 8 L22 22 L28 22 L31 18 L34 26 L37 22 L46 22" stroke="oklch(86% 0.16 90)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85"/>
+              <circle cx="19" cy="10" r="2.2" fill="oklch(86% 0.16 90)"/>
+              <circle cx="19" cy="10" r="4.5" fill="none" stroke="oklch(86% 0.16 90)" stroke-width="0.5" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="pillar-no num">01 ·</div>
+        </div>
+        <div>
+          <h3>Gerência e monitoramento de TI</h3>
+          <p>Operação contínua de ambientes corporativos em três níveis — Básica, Padrão e Avançada — cobrindo monitoração ativa, manutenção preventiva, atendimento a incidentes e relatórios técnicos mensais.</p>
+          <div class="tags">
+            <span class="tag">Zabbix</span>
+            <span class="tag">Nagios</span>
+            <span class="tag">SLA dedicado</span>
+            <span class="tag">NOC remoto</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>

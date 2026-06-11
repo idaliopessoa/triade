@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <rect x="4" y="12" width="24" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <path d="M10 24 L14 28 L22 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="40" y="32" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="-0.5" fill="currentColor">Check Point</text>
+</svg>

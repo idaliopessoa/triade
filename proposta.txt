@@ -1,0 +1,64 @@
+Parte I – triade e suas Competências
+
+Sobre a triade e sua História de Mercado
+
+A triade (Tríade Análise de Sistemas Ltda), apesar de sua razão social, é uma empresa do setor de infraestrutura de TIC, fundada em 1.994, que desde 2001 teve atuações focadas em algumas tecnologias, principalmente no sistema operacional Debian GNU/Linux e outras ferramentas Open Source que orbitam o ecossistema Linux. Essa vocação foi moldada pelas preferências tecnológicas dos sysadmins, DBAs e projetistas que atuaram na empresa, mas também refletiu absorção e aceitação do mercado por essas tecnologias – em especial no setor público –.
+
+A década de 00 foi marcada pela disseminação maciça, agressiva e até descontrolada da tecnologia IP para dentro das instituições. Os acessos discados foram substituídos por outras tecnologias com banda passante maior, custo inferior e conectividade permanente e constante. Saíram os dial-ups e entraram os links dedicados de várias tecnologias diferentes – Wi-Fi por antenas externas, acessos xDSL, acessos por cabo coaxial em tecnologia DOCSIS, surgimento das primeiras redes óticas metropolitanas do tipo Comep financiadas pelo Poder Público, etc. 
+
+A tecnologia IP não era mais para uso interno em redes locais. Era para a interconexão empresarial ampla e divulgação de serviços institucionais na Internet. Sendo que a própria Internet se convertia de meio de pesquisa, hobby e modismo tecnológico em um insipiente e incipiente de marketing empresarial e plataforma para negócios.
+
+A triade se posicionou para atender essa demanda de interconexão interna e com a Internet. Especificamos, instalamos, configuramos e gerenciamos de firewalls IP, servidores de e-mail, servidores HTTP(s) e de Aplicação, servidores para repositórios de arquivos, controladores de domínio em diferentes tecnologias, roteadores IPs de dezenas de fabricantes (além dos omnipresentes equipamentos Cisco), switches gerenciáveis e equipamentos Wi-Fi para redes locais, WANs e redes de microdispositivos com interfaces IEEE 802.11. Além disso, projetamos, instalamos, diagnosticamos e auditamos redes de cabeamento estruturado, redes WAN, planos de endereçamento IP, redes óticas para campus e centenas de instalações com milhares de equipamentos interligados.
+
+Essa atuação foi ampla geograficamente e mercadologicamente, pois atendemos de instituições federais a pequenas entidades privadas (com alguns poucos hosts), passando por grandes empresas privadas, entidades do Poder Judiciário, consórcios empresariais, prefeituras, câmaras municipais, defensorias e assembleias. Tivemos atuação em 16 Estados do Brasil e em todas as regiões do País.
+ 
+Apesar de sua vocação, a triade atuou (e atua) com sucesso com outras tecnologias proprietárias e no decorrer dos anos foi1 (e ainda é) parceiro de players relevantes no mercado nacional e mundial, como: Red Hat, Check Point, Watch Guard e Trend Micro.
+
+Finalizando este histórico de atuação citamos que a triade teve atuação exitosa em serviços de consultoria de TIC, como: elaboração de documentos consultivos (PETIs e PDTIs), normativos (Políticas de Segurança e Análise de Riscos) e planos de migração de tecnologias para estruturas de médio e grande porte.
+
+A próxima seção deste documento não se concentra no histórico de mercado, mas quais competências atuais da triade podem se integrar com a Telebrás, seus serviços de telecomunicações e as possibilidades dos seus data centers para a oferta de IaaS (infraestrutura como serviço).
+ 
+Competências
+
+Entre as iniciativas exitosas que ocorreram durante a atuação da empresa, optamos por citar projetos e demandas que podem ser executadas através de servidores e ativos de rede a serem alocados dentro do DC da Telebrás, em atendimento ao pleito da RFP abordada, e para consumo da clientela.
+
+ As iniciativas abaixo não estão em ordem de importância comercial ou de faturamento para a triade, mas tentando citar a abordagem usada nos lotes de interesse desta solicitação de proposta e refletida na tabela de preços.
+
+Fornecimento de Workloads de Computação em Nuvem (Cloud Computing)
+
+Através da alocação de servidores e ativos de rede da triade – switches e firewalls – nos DCs da Telebrás, podem ser ofertados serviços e workloads de computação em nuvem com diferentes finalidades:
+•⁠  ⁠controladores de domínio e servidores de arquivos em diferentes soluções;
+•⁠  ⁠servidores de e-mail;
+•⁠  ⁠servidores Internet com aplicações abertas ao público;
+•⁠  ⁠servidores de bancos de dados;
+•⁠  ⁠NAS e servidores FTP/HTTP e NFS para backup remoto;
+•⁠  ⁠servidores HTTP(s) com websites comerciais e institucionais;
+•⁠  ⁠servidores com aplicações de monitoramento de rede IP para ISPs e outras instituições.
+
+Fornecimento de Camadas de Virtualização
+
+Pela alocação de servidores físicos da Dell, podem ser ofertados ambientes de virtualização de tecnologias e fornecedores: VATES XCP-ng, Microsoft Hyper-V, Proxmox VE e Xen Project Hypervisor.
+
+Pela listagem, pode-se perceber que podemos abordar produtos comerciais e baseados em Open Source com ambos os modelos de virtualização: tipo 1 (Xen Project Hypervisor) e tipo 2 (Microsoft Hyper-V, Proxmox VE). Em relação as opções de software livre, onde a triade se destaca, podemos atender clientes com soluções baseadas em OVA KVM e Xen Project.
+
+Inclusive, o processo de “subida” de cargas de trabalho de clientes a serem captados pode ser realizado junto com uma etapa de migração de formato de máquina virtual e de camada de virtualização, conforme a listagem abaixo:
+a) migração de VMs em ESXi para Xen Project;
+b) migração de VMs em OVA KVM para VATES XCP-ng;
+c) migração de VMs Citrix XenServer para VATES XCP-ng;
+d) migração de VMs VATES XCP-ng para Xen Project Hypervisor;
+e) migração de VMs em Microsoft Hyper-V para Xen Project Hypervisor e VATES XCP-ng.
+
+Fornecimento de Instâncias de SGDBs
+
+Como temos experiência com sustentação de dezenas de aplicações que usaram uma considerável variedade de SGDBs: Oracle DB, Microsoft SQL Server, Sun/Oracle mySQL e iniciativas de software livre como Firebird DB, MariaDB e PostgreSQL (com o ambiente de desenvolvimento Supabase da empresa homônima).
+Essa experiência pode se materializar pela mesma oferta de tais cargas de trabalho em servidores da triade inseridos em DCs da Telebrás.
+
+Fornecimento de Orquestração em Contêineres
+
+Recentemente, a triade iniciou o atendimento de clientes que usam aplicações em contêineres com a plataforma Docker e o mecanismo de orquestração CNC Kubernetes. Lembrando que algumas camadas de virtualização citadas anteriormente neste documento também podem ser usadas para a orquestração de contêineres.
+
+Fornecimento de Workloads de Segurança da Informação
+
+Demandas de clientes ainda baseadas em tecnologias legadas como netfilter iptables podem ser migradas para dentro dos DCs da Telebrás. Bem como, soluções de porte médio e grande, ancoradas em netgate pfSense ou appliances Check Point.
+
+Tanto para o uso clássico de separação de segmentos e tráfego IP, como para implementação de distribuição de tráfego e túneis VPNs (IPSec, PPtP/GRE, túnel SSH, OpenVPN, etc.).

@@ -1,0 +1,321 @@
+{
+  "schema": "open-design.design-manifest.v1",
+  "title": "52f7144e-3abe-4f7d-b091-2db9049f7bfc",
+  "entryFile": "index.html",
+  "sourceFiles": {
+    "all": [
+      "assets/logos/apache.svg",
+      "assets/logos/checkpoint.svg",
+      "assets/logos/debian.svg",
+      "assets/logos/docker.svg",
+      "assets/logos/firebird.svg",
+      "assets/logos/hyperv.svg",
+      "assets/logos/kubernetes.svg",
+      "assets/logos/mariadb.svg",
+      "assets/logos/microsoftsqlserver.svg",
+      "assets/logos/oracle.svg",
+      "assets/logos/postgresql.svg",
+      "assets/logos/proxmox.svg",
+      "assets/logos/redhat.svg",
+      "assets/logos/trendmicro.svg",
+      "assets/logos/ubuntu.svg",
+      "assets/logos/vmware.svg",
+      "assets/logos/watchguard.svg",
+      "assets/logos/windows.svg",
+      "brand-extract/identity-p01.png",
+      "brand-extract/identity-p02.png",
+      "brand-extract/identity-p03.png",
+      "brand-extract/identity-p04.png",
+      "brand-extract/identity-p05.png",
+      "brand-extract/identity-p06.png",
+      "brand-extract/identity-p07.png",
+      "brand-extract/identity-p08.png",
+      "brand-extract/mpfw6pni-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.pdf.png",
+      "brand-spec.md",
+      "clientes-hero-claro.jpg",
+      "clientes-hero.jpg",
+      "clientes.html",
+      "contato-hero-claro.jpg",
+      "contato-hero.jpg",
+      "contato.html",
+      "css/site.css",
+      "hero-datacenter.jpg",
+      "index-hero-claro.jpg",
+      "index-hero-executivo.jpg",
+      "index.html",
+      "mpfw6pni-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.pdf",
+      "mpfw6pni-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.txt",
+      "mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf",
+      "mpfw8exf-triade---Catalogo-4S2025-v4.1.txt",
+      "mpfw8jrf-propostacomercialtriade.rtf",
+      "mpg2oh21-Logo-symbol.svg",
+      "mpg2oh24-logodark.svg",
+      "mpg2oh27-logotriade.svg",
+      "mpg2oh2e-logowhite.svg",
+      "mpg34yy8-_11162.otf",
+      "mpg34yy9-_11163.otf",
+      "mpg34yy9-_11164.otf",
+      "mq9imfrj-propostacomercialtriade.rtf",
+      "mq9imiox-triade---Catalogo-4S2025-v4.1.pdf",
+      "mq9infhn-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.pdf",
+      "pillar-01-icon-preview.html",
+      "proposta.txt",
+      "servicos-hero-claro.jpg",
+      "servicos-hero.jpg",
+      "servicos.html",
+      "sobre-hero-claro.jpg",
+      "sobre-hero.jpg",
+      "sobre.html",
+      "telebras-hero.jpg",
+      "teste-hero-claro.jpg"
+    ],
+    "html": [
+      "clientes.html",
+      "contato.html",
+      "index.html",
+      "pillar-01-icon-preview.html",
+      "servicos.html",
+      "sobre.html"
+    ],
+    "css": [
+      "css/site.css"
+    ],
+    "scriptsAndComponents": [],
+    "assets": [
+      "assets/logos/apache.svg",
+      "assets/logos/checkpoint.svg",
+      "assets/logos/debian.svg",
+      "assets/logos/docker.svg",
+      "assets/logos/firebird.svg",
+      "assets/logos/hyperv.svg",
+      "assets/logos/kubernetes.svg",
+      "assets/logos/mariadb.svg",
+      "assets/logos/microsoftsqlserver.svg",
+      "assets/logos/oracle.svg",
+      "assets/logos/postgresql.svg",
+      "assets/logos/proxmox.svg",
+      "assets/logos/redhat.svg",
+      "assets/logos/trendmicro.svg",
+      "assets/logos/ubuntu.svg",
+      "assets/logos/vmware.svg",
+      "assets/logos/watchguard.svg",
+      "assets/logos/windows.svg",
+      "brand-extract/identity-p01.png",
+      "brand-extract/identity-p02.png",
+      "brand-extract/identity-p03.png",
+      "brand-extract/identity-p04.png",
+      "brand-extract/identity-p05.png",
+      "brand-extract/identity-p06.png",
+      "brand-extract/identity-p07.png",
+      "brand-extract/identity-p08.png",
+      "brand-extract/mpfw6pni-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.pdf.png",
+      "brand-spec.md",
+      "clientes-hero-claro.jpg",
+      "clientes-hero.jpg",
+      "contato-hero-claro.jpg",
+      "contato-hero.jpg",
+      "hero-datacenter.jpg",
+      "index-hero-claro.jpg",
+      "index-hero-executivo.jpg",
+      "mpfw6pni-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.pdf",
+      "mpfw6pni-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.txt",
+      "mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf",
+      "mpfw8exf-triade---Catalogo-4S2025-v4.1.txt",
+      "mpfw8jrf-propostacomercialtriade.rtf",
+      "mpg2oh21-Logo-symbol.svg",
+      "mpg2oh24-logodark.svg",
+      "mpg2oh27-logotriade.svg",
+      "mpg2oh2e-logowhite.svg",
+      "mpg34yy8-_11162.otf",
+      "mpg34yy9-_11163.otf",
+      "mpg34yy9-_11164.otf",
+      "mq9imfrj-propostacomercialtriade.rtf",
+      "mq9imiox-triade---Catalogo-4S2025-v4.1.pdf",
+      "mq9infhn-Superliga66---Proposta-de-Identidade-Visual-v4.0---04.2019.pdf",
+      "proposta.txt",
+      "servicos-hero-claro.jpg",
+      "servicos-hero.jpg",
+      "sobre-hero-claro.jpg",
+      "sobre-hero.jpg",
+      "telebras-hero.jpg",
+      "teste-hero-claro.jpg"
+    ]
+  },
+  "screens": [
+    {
+      "file": "clientes.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    },
+    {
+      "file": "contato.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    },
+    {
+      "file": "index.html",
+      "role": "launcher-overview",
+      "implementationNote": "Use this as the navigation/overview entry only; implement each linked screen file as its own route/surface."
+    },
+    {
+      "file": "pillar-01-icon-preview.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    },
+    {
+      "file": "servicos.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    },
+    {
+      "file": "sobre.html",
+      "role": "screen",
+      "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
+    }
+  ],
+  "screenFilePolicy": {
+    "mode": "screen-file-first",
+    "entryFileRole": "launcher-overview",
+    "rules": [
+      "Each distinct user-facing screen or surface must be delivered and implemented as its own file/route.",
+      "If a landing page is present or requested, keep it in landing.html and do not merge it into the product app screen.",
+      "When multiple HTML screens exist, index.html is a launcher/overview only; it must not be treated as the combined final UI.",
+      "Keep product app screens, landing pages, platform screens, and OS widget surfaces separate in production code."
+    ]
+  },
+  "appModules": [
+    "Identify domain-specific in-app modules from the exported UI; do not reduce them to generic cards.",
+    "For each major module, implement purpose, default/loading/empty/error/success states, and responsive behavior.",
+    "Keep app modules separate from OS home-screen widgets in the production component model."
+  ],
+  "osWidgets": [
+    "If the export includes home-screen, lock-screen, Live Activity, tablet glance, or Android widget surfaces, implement them as platform quick-access surfaces outside the app UI.",
+    "If none are present, do not invent OS widgets unless the product requirements request them."
+  ],
+  "landingPage": {
+    "detection": "Inspect files and screen names for a marketing/landing page surface. If present, keep it separate from product app screens.",
+    "requiredSections": [
+      "hero",
+      "value props",
+      "product proof/screenshots",
+      "feature proof",
+      "CTA"
+    ]
+  },
+  "tokens": {
+    "source": [
+      "css/site.css"
+    ],
+    "required": [
+      "background",
+      "surface",
+      "foreground",
+      "muted text",
+      "border",
+      "accent",
+      "radius",
+      "shadow",
+      "spacing",
+      "type scale",
+      "motion"
+    ],
+    "note": "Extract/freeze tokens before framework implementation so coding tools do not substitute default theme colors or typography."
+  },
+  "interactions": {
+    "source": [
+      "index.html"
+    ],
+    "requiredStates": [
+      "default",
+      "hover",
+      "focus",
+      "active",
+      "disabled",
+      "loading",
+      "empty",
+      "error",
+      "success"
+    ],
+    "requiredBehaviors": [
+      "forms/validation where present",
+      "tabs/filters where present",
+      "dialogs/sheets/drawers where present",
+      "copy/generate/share actions where present",
+      "player or quick controls where present"
+    ],
+    "note": "If the prototype is static, derive missing behavior from visible controls and document it before coding."
+  },
+  "responsiveViewports": [
+    {
+      "name": "mobile-compact",
+      "width": 360,
+      "height": 800,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-standard",
+      "width": 390,
+      "height": 844,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "mobile-large",
+      "width": 430,
+      "height": 932,
+      "category": "mobile",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "foldable-small-tablet",
+      "width": 600,
+      "height": 960,
+      "category": "foldable-tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-portrait",
+      "width": 820,
+      "height": 1180,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "tablet-landscape",
+      "width": 1024,
+      "height": 768,
+      "category": "tablet",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "laptop",
+      "width": 1366,
+      "height": 768,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "category": "desktop",
+      "mustAvoidHorizontalScroll": true
+    },
+    {
+      "name": "wide",
+      "width": 1920,
+      "height": 1080,
+      "category": "wide",
+      "mustAvoidHorizontalScroll": true
+    }
+  ],
+  "implementationChecklist": [
+    "Open entryFile first and map screens, modules, tokens, and interactions.",
+    "Extract tokens before writing framework components.",
+    "Implement app-specific modules with real states instead of generic card grids.",
+    "Preserve or rebuild JS interactions for meaningful UX actions.",
+    "Validate screenshots at desktop/tablet/mobile viewports with no horizontal overflow.",
+    "Keep landing pages, in-app modules, and OS widgets as separate implementation surfaces."
+  ]
+}

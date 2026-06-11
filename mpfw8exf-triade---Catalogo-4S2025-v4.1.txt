@@ -1,0 +1,173 @@
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg1 ---
+Catálogo de Serviços
+• Gerência e Monitoramento de TI
+• Implantação de Servidores e de Redes
+• Computação em Nuvem e Migração de Hypervisors
+• Segurança da Informação
+(83)999 743 153
+ 
+www.triade.net.br
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg2 ---
+Página 2
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg3 ---
+Os seus dados estão seguros?
+Com a imensa gama de aplicações e 
+áreas  da  informática,  é  necessário  que  o  
+mercado  disponha  de  empresas  que  tenham 
+nichos  de  atuação  e  competências  bem  
+definidas  para  poder  suprir  soluções  que  
+funcionem com confiabilidade e qualidade.
+Ao longo de mais de duas décadas,  
+a triade tem focado seus esforços na área de  
+rede  de  computadores  e  segurança  da  
+informação  visando  oferecer  ao  mercado  
+soluções de interconexão e com a Internet; atuando na área de prestação de serviços  
+para gestão de rede, monitoramento de aplicações e estruturas e proteção de dados.
+Nosso padrão de atuação está baseado no seguinte grupo de atividades para  
+manter a continuidade das operações de uma rede e a perda de dados:
+* atividades de organização do funcionamento da rede e do ambiente de TI;
+* configurações de  proteção de dados  por restrição de funcionamento por  
+dispositivos externos;
+*  configurações  de  autoproteção  dos  dados  por  medidas  inseridas  nos  
+próprios equipamentos que guardam os dados;
+*  medidas  de  registros  de  operações  que  combinadas  a  medidas  de 
+bloqueio permitem que os dados sejam mantidos seguros, mesmo em caso de atividades 
+hostis;
+* medidas de backup (cópias de dados) em diferentes níveis para diferentes 
+equipamentos.
+A triade  é  uma  empresa  de  perfil  estritamente  técnico;  uma  das  grandes  
+vantagens em dispor dos nossos serviços é poder contar com uma larga experiência,  
+adquirida em diferentes tipos de instituições, em mais de 200 clientes que contaram com 
+a nossa ajuda e acesso ao nosso conhecimento adquirido ao longo desses anos.
+Página 3
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg4 ---
+Áreas de Atuação
+Gerência e Monitoramento de TI
+A triade realiza a gerência e o monitoramento de TI e estruturas de rede em  
+diferentes  níveis  de  atendimento  -  com  variações  nos  procedimentos  de  segurança  
+adotados e na cobertura ou não as estações de trabalho –.
+Gerência de TI com Segurança Básica – gerência de ativos de rede com o  
+nível  básico  de  gerenciamento  de  funcionamento  e  de  segurança  da  informação,  
+dedicada a filiais de instituições sem servidores de rede e cujos negócios não tenham  
+uma grande dependência de recursos de informática;
+Gerência de TI com Segurança Padrão  –  
+gerenciamento de TI que é dedicada a imensa maioria  
+das instituições e empresas, neste nível estão inclusos  
+registro  de  tentativas  de  invasão,  monitoramento  das 
+atividades  dos  servidores  e  um  grande  conjunto  de  
+alterações de funcionamento dos sistemas operacionais  
+dos mesmos para aumentar a segurança interna;
+Gerência de TI com Segurança Avançada – gerência de TI de rede com o  
+nível avançado de monitoramento de funcionamento, nessa versão, optamos por uma  
+grande quantidade de medidas de segurança da informação, dedicada a instituições de  
+grande porte, empresas que lidam com informações financeiras, instituições com alto grau 
+de  dependência  de  recursos  de  informática  e  alto  nível  de  sigilo  das  informações  
+processadas na rede.
+Ademais temos uma experiência diferenciada na montagem de estruturas de  
+monitoramento de dados, equipamentos de rede e aplicativos, pois contamos com uma  
+mão de obra qualificada que está acima do nível do mercado local. Já tendo atuado na  
+montagem de contact centers voltados especificamente para monitoramento de ativos de  
+rede WAN e outras estruturas específicas.
+Página 4
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg5 ---
+Implantação de Servidores de Rede
+Além do gerenciamento de TI continuado, temos uma considerável experiência  
+na implantação de servidores e serviços de rede de diferentes fabricantes:
+● servidores com Microsoft Windows Server (em diferentes versões);
+● servidores com Debian GNU/Linux, Ubuntu LTS e Red Hat ES;
+● servidores com camadas de virtualização, como: VMware vSphere, Citrix  
+XenServer, xcp-ng Project, Microsoft Hyper-V e Xen OP.
+Nesses equipamentos, já atuamos com:
+● netfilter Iptables e Squid Cache;
+● instalação de VPNs cliente/servidor e servidor/servidor com os protocolos  
+IPSec, PPtP/GRE, túnel SSH, OpenVPN, L2F e L2TP;
+● Apache HTTP Server;
+● Apache Tomcat;
+● e-mail com Postfix, Sendmail e roundcube;
+●  Bancos  de  dados  com  Oracle  DB,  Oracle  MySQL,  PostgreSQL  Org.,  
+Microsoft SQL Server e Firebird OP;
+● Microsoft Active Directory e Microsoft File Server.
+Página 5
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg6 ---
+Consultoria em Informática e Telecomunicações
+Em caso de dúvidas sobre o funcionamento de estrutura de telecomunicações  
+e informática ou em necessidade de transferência de conhecimento tecnológico, a triade  
+pode  atuar  como  uma  avaliadora  de  funcionamento  das  instalações  dos  clientes.  
+Avaliando e recomendando soluções, produtos, protocolos ou serviços. Abaixo, uma curta  
+listagem das consultorias e avaliações de funcionamento que fizemos ao longo dos anos.
+Dimensionamento de Redes WAN - projetos e especificações técnicas para a  
+concepção e contratação de redes remotas usando os protocolos de rede de mercado -  
+PPP, Metro Ethernet, tecnologias xDSL, DOCSIS/MMDS, MPLS ou SD/WAN -, através de  
+operadoras de telecomunicações com ou sem circuitos dedicados. Já atuamos na triade  
+com a elaboração de diversos editais de contratação de telefonia e de rede remota para  
+órgãos estaduais e federais.
+Planos de Endereçamento IP – concepção de planos de endereçamento IP e  
+denominação  de  ativos  para  estruturas  com  múltiplas  sedes  e  com  uma  grande  
+quantidade de dispositivos de rede.
+Avaliação de Redes de Computadores  - as avaliações podem ser feitas de  
+forma isolada nos seguimentos abaixo ou em todos:
+*  Redes  Locais  -  verificação  do  funcionamento  de  redes  locais  -  
+notadamente, o funcionamento de switches Ethernet, estado da estrutura de cabeamento  
+e performance de servidores e estações na execução de atividades e aplicativos -;
+* Redes WANs - auditoria do funcionamento de roteadores IPs, canais de  
+dados e itens associados - banda passante trafegada, taxas de erros, taxas de utilização  
+de equipamentos e enlaces de dados -;
+* Redes Wi-Fi - averiguação de redes wireless - IEEE 802.11 – em relação aos  
+aspectos de segurança , uso do espectro, SNR e outros aspectos de uso.
+PDTI / PETI  - elaboração de planos diretores de tecnologia da informação e  
+planejamento estratégico de informática e telecomunicações para empresas e órgãos  
+públicos.
+Página 6
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg7 ---
+Segurança da Informação
+A triade tem competências comprovadas na realização das seguintes ações na  
+área de segurança da informação, instalação e configuração de ativos de segurança e  
+serviços de proteção as informações em instituições públicas e privadas.
+Implantação de Filtragem Internet  – a triade implanta há anos firewalls com  
+diferentes níveis de acesso nos mais diversos tipos de instituições: bancos, colégios,  
+hospitais, indústrias, etc; atualmente, contamos ainda com a parceria da Check Point para  
+ofertar uma solução proprietária.
+Análise de Riscos – através de uma análise de risco, os processos de negócio 
+da instituição são catalogados, conjuntamente, com os ativos de informação essenciais a  
+realização desses processos. O resultado é um documento que serve como base para a  
+elaboração de políticas de segurança realmente efetivas e úteis para a instituição.
+Hardening  de  Sistemas  Operacionais  –  análise  e  modificação  de  
+funcionamento de sistemas operacionais de servidores com medidas preventivas para  
+aumentar  o  nível  de  segurança  dos  mesmos  e  possibilitar  a  detecção  de  
+comprometimentos mais fácil e rapidamente, em caso de ocorrência.
+Página 7
+
+--- mpfw8exf-triade---Catalogo-4S2025-v4.1.pdf pg8 ---
+Clientes
+Abaixo, uma pequena listagem das instituições públicas e privadas, em uma 
+vasta gama de negócios, que já se beneficiaram dos nossos produtos, serviços e 
+soluções.
+Atavarejo Lima
+BeHOH – Soluções para Eventos
+Bitssoft
+Cinte Telecomunicações
+Colégio Lourdinas
+Colégio IE
+COMSEDER - Cooperativa Médica
+Elmar Informática
+EMCASA – Embalagens Flexíveis
+IM Martins Construções Elétricas
+Nordesa Comércio
+NTSec
+Polpa de Frutas Ideal
+Tribunal Regional Eleitoral – PB
+TS7 Contabilidade
+Ultra Distribuidora
+Avenida Coremas, 530 – Caixa Postal 35
+Centro – João Pessoa – PB
+58013-430
+83.3578-3153
+ cl@triade.net.br 
+ www.triade.net.br
+Página 8

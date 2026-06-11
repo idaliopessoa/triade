@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato · triade — engenharia direta, sem comercial agressivo</title>
+  <meta name="description" content="Fale com a engenharia da Tríade Análise de Sistemas. João Pessoa/PB. Conversa direta, sem triagem comercial." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+
+  <header class="topnav" data-od-id="topnav" id="topnav">
+    <div class="container topnav-inner">
+      <a href="index.html" class="brand" aria-label="triade">
+        <img class="mark" src="mpg2oh2e-logowhite.svg" alt="triade" />
+      </a>
+      <nav id="primary-nav">
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="contato.html" aria-current="page">Contato</a>
+      </nav>
+      <a href="mailto:cl@triade.net.br" class="btn btn-primary">E-mail direto</a>
+      <button class="menu-btn" aria-label="Menu" aria-controls="primary-nav" aria-expanded="false" id="menu-toggle">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <!-- ─── HERO ────────────────────────────────────────────────── -->
+    <section class="section hero hero--light" data-od-id="hero" style="padding-block: clamp(72px, 10vw, 140px);">
+      <div class="hero-photo" aria-hidden="true" style="background-image: url('contato-hero-claro.jpg');"></div>
+      <div class="container">
+        <div style="max-width: 880px;">
+          <p class="eyebrow">Contato</p>
+          <h1>Conte o problema. Devolvemos um plano técnico claro.</h1>
+          <p class="lead" style="margin-top: var(--gap-lg); max-width: 70ch;">
+            Sem formulário-armadilha, sem comercial agressivo. Toda primeira conversa é com um engenheiro responsável pela área correspondente — não com SDR.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FORM + ENDEREÇO ────────────────────────────────────── -->
+    <section class="section section--light" data-od-id="form-section">
+      <div class="container grid-2-1" style="gap: var(--gap-2xl);">
+
+        <!-- FORM -->
+        <form id="contact-form" novalidate>
+          <p class="eyebrow">Formulário de contato</p>
+          <h2 style="margin-bottom: var(--gap-lg);">Conte sobre o ambiente.</h2>
+
+          <div class="stack" style="gap: var(--gap-md);">
+            <div class="grid-2" style="gap: var(--gap-md);">
+              <div class="field">
+                <label for="f-name">Nome</label>
+                <input id="f-name" name="name" class="input" type="text" placeholder="Como você prefere ser chamado" required />
+              </div>
+              <div class="field">
+                <label for="f-org">Organização</label>
+                <input id="f-org" name="org" class="input" type="text" placeholder="Empresa, órgão ou instituição" />
+              </div>
+            </div>
+
+            <div class="grid-2" style="gap: var(--gap-md);">
+              <div class="field">
+                <label for="f-email">E-mail</label>
+                <input id="f-email" name="email" class="input" type="email" placeholder="voce@empresa.com.br" required />
+              </div>
+              <div class="field">
+                <label for="f-phone">Telefone (opcional)</label>
+                <input id="f-phone" name="phone" class="input" type="tel" placeholder="(83) 9 9999-9999" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-topic">Sobre o que é a conversa</label>
+              <select id="f-topic" name="topic" class="select" required>
+                <option value="">Selecione um tópico</option>
+                <option value="ti-redes">TI e Redes — gerência, implantação, segurança</option>
+                <option value="paas">PaaS — plataforma soberana, nuvem, IA</option>
+                <option value="consultoria">Consultoria especializada — PDTI / PETI</option>
+                <option value="outro">Outro assunto</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Descreva o ambiente ou o problema</label>
+              <textarea id="f-message" name="message" class="textarea" placeholder="Tamanho da operação, sistemas em uso, restrições conhecidas, prazo. Quanto mais concreto, mais útil a resposta." required></textarea>
+            </div>
+
+            <div class="row" style="justify-content: space-between; flex-wrap: wrap; gap: var(--gap-md); margin-top: var(--gap-md);">
+              <p class="meta" style="max-width: 36ch; color: var(--muted-dark);">
+                Ao enviar, você concorda em ser contatado por nossa equipe técnica. Nenhuma informação é compartilhada.
+              </p>
+              <button type="submit" class="btn btn-primary">Enviar para a engenharia →</button>
+            </div>
+
+            <div id="form-status" class="meta" role="status" aria-live="polite" style="color: var(--muted-dark); min-height: 24px;"></div>
+          </div>
+        </form>
+
+        <!-- ENDEREÇO + CANAIS -->
+        <aside class="stack" style="gap: var(--gap-xl);">
+          <div>
+            <p class="eyebrow">Onde encontrar</p>
+            <h3 style="margin-top: 12px; margin-bottom: 14px;">Sede em João Pessoa</h3>
+            <address style="font-style: normal; color: var(--muted-dark); line-height: 1.7;">
+              Av. Coremas, 530<br />
+              Centro · João Pessoa / PB<br />
+              CEP <span class="num">58013-430</span>
+            </address>
+            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Coremas+530+Centro+Jo%C3%A3o+Pessoa+PB"
+               target="_blank" rel="noopener"
+               class="btn btn-ghost btn-arrow"
+               style="padding: 0; margin-top: 16px; color: var(--fg-dark);">Ver no mapa</a>
+          </div>
+
+          <hr class="rule" />
+
+          <div>
+            <p class="eyebrow">Telefone</p>
+            <p style="margin: 12px 0 6px; font-family: var(--font-mono); font-size: 18px; color: var(--fg-dark);">
+              <a href="tel:+558335783153">(83) 3578-3153</a>
+            </p>
+            <p style="margin: 0; font-family: var(--font-mono); font-size: 18px; color: var(--fg-dark);">
+              <a href="tel:+5583999743153">(83) 99974-3153</a>
+            </p>
+            <p class="meta" style="color: var(--muted-dark); margin-top: 8px;">WhatsApp disponível no número móvel.</p>
+          </div>
+
+          <hr class="rule" />
+
+          <div>
+            <p class="eyebrow">E-mail</p>
+            <p style="margin: 12px 0 6px;">
+              <a href="mailto:cl@triade.net.br" style="font-family: var(--font-mono); font-size: 18px; color: var(--fg-dark);">cl@triade.net.br</a>
+            </p>
+            <p class="meta" style="color: var(--muted-dark);">Canal direto com a engenharia.</p>
+          </div>
+
+          <hr class="rule" />
+
+          <div>
+            <p class="eyebrow">Horário de atendimento</p>
+            <ul style="list-style: none; padding: 0; margin: 12px 0 0; color: var(--muted-dark); display: flex; flex-direction: column; gap: 6px;">
+              <li class="row-between"><span>Segunda a sexta</span><span class="num">08:00 — 18:00</span></li>
+              <li class="row-between"><span>Sábado</span><span class="num">Sob agendamento</span></li>
+              <li class="row-between"><span>Plantão (clientes 24×7)</span><span class="num">Linha dedicada</span></li>
+            </ul>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ─── QUICK ROUTES ────────────────────────────────────────── -->
+    <section class="section" data-od-id="routes">
+      <div class="container stack" style="gap: var(--gap-xl);">
+        <div style="max-width: 44ch;">
+          <p class="eyebrow">Rotas rápidas</p>
+          <h2>Sabe o que precisa? Vai direto.</h2>
+        </div>
+        <div class="grid-3">
+          <a href="mailto:cl@triade.net.br?subject=Solicita%C3%A7%C3%A3o%20de%20proposta%20comercial" class="card" style="text-decoration: none;">
+            <p class="meta" style="color: var(--accent);">→</p>
+            <h3 style="margin: 8px 0 10px;">Pedir proposta comercial</h3>
+            <p style="margin: 0; color: var(--muted); font-size: 14px;">
+              Descrição do escopo, prazo desejado e premissas — direto para a engenharia responsável.
+            </p>
+          </a>
+          <a href="mailto:cl@triade.net.br?subject=Suporte%20%E2%80%94%20cliente%20ativo" class="card" style="text-decoration: none;">
+            <p class="meta" style="color: var(--accent);">→</p>
+            <h3 style="margin: 8px 0 10px;">Sou cliente · preciso de suporte</h3>
+            <p style="margin: 0; color: var(--muted); font-size: 14px;">
+              Plantão para clientes com contrato de gerência. Identifique-se com nome da operação no e-mail.
+            </p>
+          </a>
+          <a href="mailto:cl@triade.net.br?subject=Parceria%20t%C3%A9cnica" class="card" style="text-decoration: none;">
+            <p class="meta" style="color: var(--accent);">→</p>
+            <h3 style="margin: 8px 0 10px;">Parceria técnica</h3>
+            <p style="margin: 0; color: var(--muted); font-size: 14px;">
+              Fabricantes, revendas, integradores e órgãos públicos com PDTI em estruturação.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pagefoot" data-od-id="footer">
+    <div class="container">
+      <div class="grid">
+        <div class="col">
+          <a href="index.html" class="brand" aria-label="triade" style="display: inline-flex; align-items: center; margin-bottom: var(--gap-md);">
+            <img src="mpg2oh2e-logowhite.svg" alt="triade" />
+          </a>
+          <p>Tríade Análise de Sistemas Ltda.</p>
+          <p>Av. Coremas, 530 — Centro<br />João Pessoa / PB · 58013-430</p>
+          <p style="margin-top: var(--gap-md);">
+            <a href="mailto:cl@triade.net.br">cl@triade.net.br</a><br />
+            <span class="num">(83) 3578-3153</span><br />
+            <span class="num">(83) 99974-3153</span>
+          </p>
+        </div>
+        <div class="col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="servicos.html#ti-redes">TI e Redes</a></li>
+            <li><a href="servicos.html#paas">PaaS — plataforma soberana</a></li>
+            <li><a href="servicos.html#consultoria">Consultoria especializada</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="sobre.html">Sobre a Tríade</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Parcerias</h4>
+          <ul>
+            <li>Red Hat</li>
+            <li>Check Point</li>
+            <li>WatchGuard</li>
+            <li>Trend Micro</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom">
+        <span class="meta">© 1994–2026 · Tríade Análise de Sistemas Ltda.</span>
+        <span class="meta">uma rede de soluções</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // mobile nav toggle
+    (function () {
+      var btn = document.getElementById('menu-toggle');
+      var nav = document.getElementById('topnav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var open = nav.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+
+    // contact form — validação local + fallback mailto
+    (function () {
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('form-status');
+      if (!form || !status) return;
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        var name = form.elements['name'].value.trim();
+        var org = form.elements['org'].value.trim();
+        var email = form.elements['email'].value.trim();
+        var phone = form.elements['phone'].value.trim();
+        var topic = form.elements['topic'].value;
+        var message = form.elements['message'].value.trim();
+
+        if (!name || !email || !topic || !message) {
+          status.textContent = 'Preencha nome, e-mail, tópico e mensagem antes de enviar.';
+          status.style.color = 'oklch(60% 0.20 25)';
+          return;
+        }
+
+        var topicLabels = {
+          'ti-redes': 'TI e Redes',
+          'paas': 'PaaS — plataforma soberana',
+          'consultoria': 'Consultoria especializada',
+          'outro': 'Outro assunto'
+        };
+
+        var subject = 'Contato site · ' + (topicLabels[topic] || topic);
+        var body = [
+          'Nome: ' + name,
+          'Organização: ' + (org || '—'),
+          'E-mail: ' + email,
+          'Telefone: ' + (phone || '—'),
+          'Tópico: ' + (topicLabels[topic] || topic),
+          '',
+          'Mensagem:',
+          message
+        ].join('\n');
+
+        var mailto = 'mailto:cl@triade.net.br'
+          + '?subject=' + encodeURIComponent(subject)
+          + '&body=' + encodeURIComponent(body);
+
+        status.textContent = 'Abrindo seu cliente de e-mail para envio direto à engenharia…';
+        status.style.color = 'oklch(48% 0.02 260)';
+        window.location.href = mailto;
+      });
+    })();
+  </script>
+</body>
+</html>
